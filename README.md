@@ -1,17 +1,62 @@
 # SymmetricGroups
 
-How is the length of a permutation distributed once its peak set or its pinnacle set is fixed? In 2019, as an undergraduate, I computed these distributions for every permutation group S_n with n from 3 to 10, laid them out in a [Google Sheet](https://docs.google.com/spreadsheets/d/1s9cs7yTAHibGVSuVyzM0xjJRaYs3-RtTjm1MlKPQG1U/edit?usp=sharing), and color-coded the patterns I noticed. This repository holds the code behind the sheet, rewritten as a small Python package, together with checks of every pattern up to n = 20 and short proofs of the ones that can be proved. The tables, the colors and the patterns are from 2019. The package, the proofs and the checks were added in December 2026.
+This repository is about a counting question on permutations. In 2019 I helped with a research project with the authors of [arXiv:2001.07325](https://arxiv.org/abs/2001.07325). My part was to compute tables for that question, for every permutation group S_n with n from 3 to 10, and to lay them out in a [Google Sheet](https://docs.google.com/spreadsheets/d/1s9cs7yTAHibGVSuVyzM0xjJRaYs3-RtTjm1MlKPQG1U/edit?usp=sharing). I color-coded the patterns I noticed. This repository holds the code behind the sheet, rewritten as a small Python package, together with checks of every pattern up to n = 20 and short proofs of the ones that can be proved. The tables, the colors and the patterns are from 2019. The package, the proofs and the checks were added in December 2026.
+
+## The idea in pictures
+
+Put the numbers 1 to n in some order, for example 2 5 1 4 3. That is a **permutation**. There are n! of them: 120 for n = 5, and more than 3.6 million for n = 10.
+
+Plot a permutation as dots, with the position along the bottom and the value up the side, and it looks like a mountain range. A **peak** is a position whose value is higher than both of its neighbors. The **peak set** is the set of those positions. The **pinnacle set** is the set of the values found at the peaks.
+
+![The permutation 2 5 1 4 3 drawn as dots joined by lines, with the two peaks highlighted.](docs/img/a-mountain.svg)
+
+*The permutation 2 5 1 4 3. Its peaks are at positions 2 and 4, so its peak set is {2, 4}. The values there are 5 and 4, so its pinnacle set is {4, 5}.*
+
+A second idea measures how scrambled a permutation is. An **inversion** is a pair of entries that are out of order, a bigger number sitting before a smaller one. The **length** of a permutation is its number of inversions. It is also the fewest swaps of neighboring entries needed to sort it. The sorted order 1 2 3 4 5 has length 0.
+
+![The entries 2 5 1 4 3 in boxes, with five arcs joining the pairs that are out of order.](docs/img/b-inversions.svg)
+
+*Each arc joins a pair of entries that are out of order. Five arcs, so the length is 5.*
+
+Now fix a peak set, say {2}, and look at all the permutations that have exactly that peak set. Count how many have length 0, how many have length 1, and so on. That list of counts is a **row**. The same can be done for a pinnacle set. One row of the sheet is one such list. For n = 4 there are only 24 permutations, so the whole thing fits in one picture.
+
+![All 24 permutations of 1 2 3 4 as small mountain plots in three groups by peak set, each labeled with its length.](docs/img/c-all-of-four.svg)
+
+*All 24 permutations of 4, grouped by peak set. Counting the lengths within a group gives one row of the table.*
+
+Two words describe the shape of a row. It is **palindromic** if it reads the same backwards. It is **unimodal** if it rises to a single high point and then falls, with no dips along the way.
+
+![Bar chart of the row for peak set {2, 4} with n = 6, symmetric about a dashed center line.](docs/img/d-peak-row.svg)
+
+*A row for a peak set: palindromic and unimodal, with the center of symmetry dashed.*
+
+![Bar chart of the row 0 1 1 0 1 1 0 with the empty middle bar shaded.](docs/img/e-pinnacle-dip.svg)
+
+*The smallest pinnacle row that is not unimodal: pinnacle set {3}, n = 4. The shaded dip is the reason.*
+
+The sum relations and the equal rows described under [What the patterns are](#what-the-patterns-are) look like this.
+
+![Three bar charts: the row for peak set {2} plus the row for {2, 5} equals the row for {3}, n = 6.](docs/img/f-sum-relation.svg)
+
+*A sum relation at n = 6: the rows for {2} and {2, 5} add to the row for {3}.*
+
+![Two identical bar charts for the peak sets {2, 4, 7} and {2, 5, 7} at n = 9.](docs/img/g-same-row.svg)
+
+*Different peak sets can give the same row. At n = 9 the first example is {2, 4, 7} and {2, 5, 7}.*
+
+The figures are drawn by a standalone script, not by the package.
 
 ## Contents
 
-1. [Definitions](#definitions)
-2. [The Google Sheet](#the-google-sheet)
-3. [What the patterns are](#what-the-patterns-are)
-4. [Known errors in the sheet](#known-errors-in-the-sheet)
-5. [Quick start](#quick-start)
-6. [Tests and checks](#tests-and-checks)
-7. [Layout of the repository](#layout-of-the-repository)
-8. [Related work](#related-work)
+1. [The idea in pictures](#the-idea-in-pictures)
+2. [Definitions](#definitions)
+3. [The Google Sheet](#the-google-sheet)
+4. [What the patterns are](#what-the-patterns-are)
+5. [Known errors in the sheet](#known-errors-in-the-sheet)
+6. [Quick start](#quick-start)
+7. [Tests and checks](#tests-and-checks)
+8. [Layout of the repository](#layout-of-the-repository)
+9. [Related work](#related-work)
 
 ## Definitions
 

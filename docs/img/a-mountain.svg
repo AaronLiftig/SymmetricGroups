@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 372" width="560" height="372" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>The permutation 2 5 1 4 3 as a mountain plot</title><desc>Dots at heights 2, 5, 1, 4, 3 over positions 1 to 5, joined by lines. Positions 2 and 4 are peaks.</desc>
+<rect width="560" height="372" fill="#fbfaf7"/>
+<line x1="90.0" y1="70.0" x2="90.0" y2="252.0" stroke="#d9d6cd" stroke-width="1"/>
+<text x="90.0" y="272.0" font-size="14" fill="#6b7780" text-anchor="middle" font-weight="normal" >1</text>
+<line x1="185.0" y1="70.0" x2="185.0" y2="252.0" stroke="#d9d6cd" stroke-width="1"/>
+<text x="185.0" y="272.0" font-size="14" fill="#6b7780" text-anchor="middle" font-weight="normal" >2</text>
+<line x1="280.0" y1="70.0" x2="280.0" y2="252.0" stroke="#d9d6cd" stroke-width="1"/>
+<text x="280.0" y="272.0" font-size="14" fill="#6b7780" text-anchor="middle" font-weight="normal" >3</text>
+<line x1="375.0" y1="70.0" x2="375.0" y2="252.0" stroke="#d9d6cd" stroke-width="1"/>
+<text x="375.0" y="272.0" font-size="14" fill="#6b7780" text-anchor="middle" font-weight="normal" >4</text>
+<line x1="470.0" y1="70.0" x2="470.0" y2="252.0" stroke="#d9d6cd" stroke-width="1"/>
+<text x="470.0" y="272.0" font-size="14" fill="#6b7780" text-anchor="middle" font-weight="normal" >5</text>
+<line x1="78.0" y1="240.0" x2="482.0" y2="240.0" stroke="#d9d6cd" stroke-width="1"/>
+<text x="68.0" y="245.0" font-size="14" fill="#6b7780" text-anchor="end" font-weight="normal" >1</text>
+<line x1="78.0" y1="200.0" x2="482.0" y2="200.0" stroke="#d9d6cd" stroke-width="1"/>
+<text x="68.0" y="205.0" font-size="14" fill="#6b7780" text-anchor="end" font-weight="normal" >2</text>
+<line x1="78.0" y1="160.0" x2="482.0" y2="160.0" stroke="#d9d6cd" stroke-width="1"/>
+<text x="68.0" y="165.0" font-size="14" fill="#6b7780" text-anchor="end" font-weight="normal" >3</text>
+<line x1="78.0" y1="120.0" x2="482.0" y2="120.0" stroke="#d9d6cd" stroke-width="1"/>
+<text x="68.0" y="125.0" font-size="14" fill="#6b7780" text-anchor="end" font-weight="normal" >4</text>
+<line x1="78.0" y1="80.0" x2="482.0" y2="80.0" stroke="#d9d6cd" stroke-width="1"/>
+<text x="68.0" y="85.0" font-size="14" fill="#6b7780" text-anchor="end" font-weight="normal" >5</text>
+<polyline fill="none" stroke="#8a969d" stroke-width="2" stroke-linejoin="round" points="90.0,200.0 185.0,80.0 280.0,240.0 375.0,120.0 470.0,160.0"/>
+<circle cx="90.0" cy="200.0" r="6" fill="#5d6a72" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="90.0" y="186.0" font-size="14" fill="#6b7780" text-anchor="middle" font-weight="normal" >2</text>
+<circle cx="185.0" cy="80.0" r="8" fill="#d0602a" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="185.0" y="66.0" font-size="14" fill="#17788a" text-anchor="middle" font-weight="bold" >5</text>
+<circle cx="280.0" cy="240.0" r="6" fill="#5d6a72" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="280.0" y="226.0" font-size="14" fill="#6b7780" text-anchor="middle" font-weight="normal" >1</text>
+<circle cx="375.0" cy="120.0" r="8" fill="#d0602a" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="375.0" y="106.0" font-size="14" fill="#17788a" text-anchor="middle" font-weight="bold" >4</text>
+<circle cx="470.0" cy="160.0" r="6" fill="#5d6a72" stroke="#fbfaf7" stroke-width="1.5"/>
+<text x="470.0" y="146.0" font-size="14" fill="#6b7780" text-anchor="middle" font-weight="normal" >3</text>
+<text x="280.0" y="30.0" font-size="17" fill="#26323a" text-anchor="middle" font-weight="bold" >The permutation 2 5 1 4 3</text>
+<line x1="185.0" y1="90.0" x2="185.0" y2="252.0" stroke="#d0602a" stroke-width="1.6" stroke-dasharray="4 3"/>
+<line x1="375.0" y1="130.0" x2="375.0" y2="252.0" stroke="#d0602a" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="199.0" y="84.0" font-size="13" fill="#d0602a" text-anchor="start" font-weight="bold" >peak</text>
+<text x="389.0" y="124.0" font-size="13" fill="#d0602a" text-anchor="start" font-weight="bold" >peak</text>
+<text x="280.0" y="296.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="normal" >positions</text>
+<text x="280.0" y="334.0" font-size="15" fill="#d0602a" text-anchor="middle" font-weight="bold" >peak set = positions of the peaks = {2, 4}</text>
+<text x="280.0" y="358.0" font-size="15" fill="#17788a" text-anchor="middle" font-weight="bold" >pinnacle set = values at the peaks = {4, 5}</text>
+</svg>

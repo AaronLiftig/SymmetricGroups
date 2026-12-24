@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 322" width="1000" height="322" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Row {2} plus row {2, 5} equals row {3}, n = 6</title><desc>Three bar charts over lengths 0 to 15. Peak set {2} plus peak set {2, 5} adds, length by length, to peak set {3}.</desc>
+<rect width="1000" height="322" fill="#fbfaf7"/>
+<text x="500.0" y="28.0" font-size="17" fill="#26323a" text-anchor="middle" font-weight="bold" >Two rows add up to a third, for n = 6</text>
+<line x1="30.0" y1="230.0" x2="320.0" y2="230.0" stroke="#8a969d" stroke-width="1.2"/>
+<rect x="49.9" y="222.5" width="14.5" height="7.5" fill="#a9b4bb"/>
+<rect x="68.1" y="215.0" width="14.5" height="15.0" fill="#a9b4bb"/>
+<rect x="86.2" y="207.5" width="14.5" height="22.5" fill="#a9b4bb"/>
+<rect x="104.3" y="192.5" width="14.5" height="37.5" fill="#a9b4bb"/>
+<rect x="122.4" y="185.0" width="14.5" height="45.0" fill="#a9b4bb"/>
+<rect x="140.6" y="177.5" width="14.5" height="52.5" fill="#a9b4bb"/>
+<rect x="158.7" y="170.0" width="14.5" height="60.0" fill="#a9b4bb"/>
+<rect x="176.8" y="170.0" width="14.5" height="60.0" fill="#a9b4bb"/>
+<rect x="194.9" y="177.5" width="14.5" height="52.5" fill="#a9b4bb"/>
+<rect x="213.1" y="185.0" width="14.5" height="45.0" fill="#a9b4bb"/>
+<rect x="231.2" y="192.5" width="14.5" height="37.5" fill="#a9b4bb"/>
+<rect x="249.3" y="207.5" width="14.5" height="22.5" fill="#a9b4bb"/>
+<rect x="267.4" y="215.0" width="14.5" height="15.0" fill="#a9b4bb"/>
+<rect x="285.6" y="222.5" width="14.5" height="7.5" fill="#a9b4bb"/>
+<text x="39.1" y="246.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >0</text>
+<text x="93.4" y="246.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >3</text>
+<text x="147.8" y="246.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >6</text>
+<text x="202.2" y="246.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >9</text>
+<text x="256.6" y="246.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >12</text>
+<text x="310.9" y="246.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >15</text>
+<text x="175.0" y="62.0" font-size="14" fill="#26323a" text-anchor="middle" font-weight="bold" >peak set {2}</text>
+<line x1="360.0" y1="230.0" x2="650.0" y2="230.0" stroke="#8a969d" stroke-width="1.2"/>
+<rect x="398.1" y="222.5" width="14.5" height="7.5" fill="#a9b4bb"/>
+<rect x="416.2" y="207.5" width="14.5" height="22.5" fill="#a9b4bb"/>
+<rect x="434.3" y="192.5" width="14.5" height="37.5" fill="#a9b4bb"/>
+<rect x="452.4" y="170.0" width="14.5" height="60.0" fill="#a9b4bb"/>
+<rect x="470.6" y="147.5" width="14.5" height="82.5" fill="#a9b4bb"/>
+<rect x="488.7" y="140.0" width="14.5" height="90.0" fill="#a9b4bb"/>
+<rect x="506.8" y="140.0" width="14.5" height="90.0" fill="#a9b4bb"/>
+<rect x="524.9" y="147.5" width="14.5" height="82.5" fill="#a9b4bb"/>
+<rect x="543.1" y="170.0" width="14.5" height="60.0" fill="#a9b4bb"/>
+<rect x="561.2" y="192.5" width="14.5" height="37.5" fill="#a9b4bb"/>
+<rect x="579.3" y="207.5" width="14.5" height="22.5" fill="#a9b4bb"/>
+<rect x="597.4" y="222.5" width="14.5" height="7.5" fill="#a9b4bb"/>
+<text x="369.1" y="246.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >0</text>
+<text x="423.4" y="246.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >3</text>
+<text x="477.8" y="246.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >6</text>
+<text x="532.2" y="246.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >9</text>
+<text x="586.6" y="246.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >12</text>
+<text x="640.9" y="246.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >15</text>
+<text x="505.0" y="62.0" font-size="14" fill="#26323a" text-anchor="middle" font-weight="bold" >peak set {2, 5}</text>
+<line x1="690.0" y1="230.0" x2="980.0" y2="230.0" stroke="#8a969d" stroke-width="1.2"/>
+<rect x="709.9" y="222.5" width="14.5" height="7.5" fill="#d0602a"/>
+<rect x="728.1" y="207.5" width="14.5" height="22.5" fill="#d0602a"/>
+<rect x="746.2" y="185.0" width="14.5" height="45.0" fill="#d0602a"/>
+<rect x="764.3" y="155.0" width="14.5" height="75.0" fill="#d0602a"/>
+<rect x="782.4" y="125.0" width="14.5" height="105.0" fill="#d0602a"/>
+<rect x="800.6" y="95.0" width="14.5" height="135.0" fill="#d0602a"/>
+<rect x="818.7" y="80.0" width="14.5" height="150.0" fill="#d0602a"/>
+<rect x="836.8" y="80.0" width="14.5" height="150.0" fill="#d0602a"/>
+<rect x="854.9" y="95.0" width="14.5" height="135.0" fill="#d0602a"/>
+<rect x="873.1" y="125.0" width="14.5" height="105.0" fill="#d0602a"/>
+<rect x="891.2" y="155.0" width="14.5" height="75.0" fill="#d0602a"/>
+<rect x="909.3" y="185.0" width="14.5" height="45.0" fill="#d0602a"/>
+<rect x="927.4" y="207.5" width="14.5" height="22.5" fill="#d0602a"/>
+<rect x="945.6" y="222.5" width="14.5" height="7.5" fill="#d0602a"/>
+<text x="699.1" y="246.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >0</text>
+<text x="753.4" y="246.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >3</text>
+<text x="807.8" y="246.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >6</text>
+<text x="862.2" y="246.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >9</text>
+<text x="916.6" y="246.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >12</text>
+<text x="970.9" y="246.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >15</text>
+<text x="835.0" y="62.0" font-size="14" fill="#26323a" text-anchor="middle" font-weight="bold" >peak set {3}</text>
+<text x="335.0" y="165.0" font-size="34" fill="#26323a" text-anchor="middle" font-weight="normal" >+</text>
+<text x="665.0" y="165.0" font-size="34" fill="#26323a" text-anchor="middle" font-weight="normal" >=</text>
+<text x="500.0" y="275.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="normal" >length</text>
+<text x="500.0" y="302.0" font-size="14" fill="#26323a" text-anchor="middle" font-weight="normal" >Entry by entry, the first two rows add to the third. All three use the same height scale.</text>
+</svg>

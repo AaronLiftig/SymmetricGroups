@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 304" width="520" height="304" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Pinnacle row 0 1 1 0 1 1 0</title><desc>Bar chart of lengths 0 to 6 with heights 0, 1, 1, 0, 1, 1, 0. The middle bar at length 3 is zero, a dip, so the row is not unimodal.</desc>
+<rect width="520" height="304" fill="#fbfaf7"/>
+<text x="260.0" y="28.0" font-size="17" fill="#26323a" text-anchor="middle" font-weight="bold" >The smallest pinnacle row that is not unimodal</text>
+<text x="260.0" y="50.0" font-size="13" fill="#17788a" text-anchor="middle" font-weight="normal" >pinnacle set {3}, n = 4</text>
+<line x1="60.0" y1="206.0" x2="460.0" y2="206.0" stroke="#8a969d" stroke-width="1.2"/>
+<text x="88.6" y="201.0" font-size="14" fill="#26323a" text-anchor="middle" font-weight="normal" >0</text>
+<rect x="122.9" y="76.0" width="45.7" height="130.0" fill="#17788a"/>
+<text x="145.7" y="71.0" font-size="14" fill="#26323a" text-anchor="middle" font-weight="normal" >1</text>
+<rect x="180.0" y="76.0" width="45.7" height="130.0" fill="#17788a"/>
+<text x="202.9" y="71.0" font-size="14" fill="#26323a" text-anchor="middle" font-weight="normal" >1</text>
+<text x="260.0" y="201.0" font-size="14" fill="#26323a" text-anchor="middle" font-weight="normal" >0</text>
+<rect x="294.3" y="76.0" width="45.7" height="130.0" fill="#17788a"/>
+<text x="317.1" y="71.0" font-size="14" fill="#26323a" text-anchor="middle" font-weight="normal" >1</text>
+<rect x="351.4" y="76.0" width="45.7" height="130.0" fill="#17788a"/>
+<text x="374.3" y="71.0" font-size="14" fill="#26323a" text-anchor="middle" font-weight="normal" >1</text>
+<text x="431.4" y="201.0" font-size="14" fill="#26323a" text-anchor="middle" font-weight="normal" >0</text>
+<text x="88.6" y="222.0" font-size="14" fill="#6b7780" text-anchor="middle" font-weight="normal" >0</text>
+<text x="145.7" y="222.0" font-size="14" fill="#6b7780" text-anchor="middle" font-weight="normal" >1</text>
+<text x="202.9" y="222.0" font-size="14" fill="#6b7780" text-anchor="middle" font-weight="normal" >2</text>
+<text x="260.0" y="222.0" font-size="14" fill="#6b7780" text-anchor="middle" font-weight="normal" >3</text>
+<text x="317.1" y="222.0" font-size="14" fill="#6b7780" text-anchor="middle" font-weight="normal" >4</text>
+<text x="374.3" y="222.0" font-size="14" fill="#6b7780" text-anchor="middle" font-weight="normal" >5</text>
+<text x="431.4" y="222.0" font-size="14" fill="#6b7780" text-anchor="middle" font-weight="normal" >6</text>
+<rect x="231.4" y="76.0" width="57.1" height="130.0" fill="#d0602a" opacity="0.13"/>
+<text x="260.0" y="244.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="normal" >length</text>
+<text x="260.0" y="270.0" font-size="14" fill="#d0602a" text-anchor="middle" font-weight="bold" >the row rises, drops to 0 in the middle, then rises again</text>
+<text x="260.0" y="290.0" font-size="14" fill="#26323a" text-anchor="middle" font-weight="normal" >0 1 1 0 1 1 0</text>
+</svg>

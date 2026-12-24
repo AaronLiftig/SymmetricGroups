@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 306" width="900" height="306" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Peak sets {2, 4, 7} and {2, 5, 7} have the same row, n = 9</title><desc>Two identical bar charts over lengths 0 to 36, one for peak set {2, 4, 7} and one for {2, 5, 7}.</desc>
+<rect width="900" height="306" fill="#fbfaf7"/>
+<text x="450.0" y="28.0" font-size="17" fill="#26323a" text-anchor="middle" font-weight="bold" >Two different peak sets, one row, for n = 9</text>
+<line x1="30.0" y1="216.0" x2="420.0" y2="216.0" stroke="#8a969d" stroke-width="1.2"/>
+<rect x="62.7" y="215.9" width="8.4" height="0.1" fill="#a9b4bb"/>
+<rect x="73.2" y="215.5" width="8.4" height="0.5" fill="#a9b4bb"/>
+<rect x="83.8" y="214.5" width="8.4" height="1.5" fill="#a9b4bb"/>
+<rect x="94.3" y="212.3" width="8.4" height="3.7" fill="#a9b4bb"/>
+<rect x="104.8" y="208.5" width="8.4" height="7.5" fill="#a9b4bb"/>
+<rect x="115.4" y="202.5" width="8.4" height="13.5" fill="#a9b4bb"/>
+<rect x="125.9" y="193.9" width="8.4" height="22.1" fill="#a9b4bb"/>
+<rect x="136.5" y="182.4" width="8.4" height="33.6" fill="#a9b4bb"/>
+<rect x="147.0" y="168.1" width="8.4" height="47.9" fill="#a9b4bb"/>
+<rect x="157.5" y="151.6" width="8.4" height="64.4" fill="#a9b4bb"/>
+<rect x="168.1" y="133.8" width="8.4" height="82.2" fill="#a9b4bb"/>
+<rect x="178.6" y="116.1" width="8.4" height="99.9" fill="#a9b4bb"/>
+<rect x="189.2" y="100.1" width="8.4" height="115.9" fill="#a9b4bb"/>
+<rect x="199.7" y="87.2" width="8.4" height="128.8" fill="#a9b4bb"/>
+<rect x="210.2" y="78.9" width="8.4" height="137.1" fill="#a9b4bb"/>
+<rect x="220.8" y="76.0" width="8.4" height="140.0" fill="#a9b4bb"/>
+<rect x="231.3" y="78.9" width="8.4" height="137.1" fill="#a9b4bb"/>
+<rect x="241.9" y="87.2" width="8.4" height="128.8" fill="#a9b4bb"/>
+<rect x="252.4" y="100.1" width="8.4" height="115.9" fill="#a9b4bb"/>
+<rect x="262.9" y="116.1" width="8.4" height="99.9" fill="#a9b4bb"/>
+<rect x="273.5" y="133.8" width="8.4" height="82.2" fill="#a9b4bb"/>
+<rect x="284.0" y="151.6" width="8.4" height="64.4" fill="#a9b4bb"/>
+<rect x="294.6" y="168.1" width="8.4" height="47.9" fill="#a9b4bb"/>
+<rect x="305.1" y="182.4" width="8.4" height="33.6" fill="#a9b4bb"/>
+<rect x="315.6" y="193.9" width="8.4" height="22.1" fill="#a9b4bb"/>
+<rect x="326.2" y="202.5" width="8.4" height="13.5" fill="#a9b4bb"/>
+<rect x="336.7" y="208.5" width="8.4" height="7.5" fill="#a9b4bb"/>
+<rect x="347.3" y="212.3" width="8.4" height="3.7" fill="#a9b4bb"/>
+<rect x="357.8" y="214.5" width="8.4" height="1.5" fill="#a9b4bb"/>
+<rect x="368.4" y="215.5" width="8.4" height="0.5" fill="#a9b4bb"/>
+<rect x="378.9" y="215.9" width="8.4" height="0.1" fill="#a9b4bb"/>
+<text x="35.3" y="232.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >0</text>
+<text x="98.5" y="232.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >6</text>
+<text x="161.8" y="232.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >12</text>
+<text x="225.0" y="232.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >18</text>
+<text x="288.2" y="232.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >24</text>
+<text x="351.5" y="232.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >30</text>
+<text x="414.7" y="232.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >36</text>
+<text x="225.0" y="60.0" font-size="14" fill="#26323a" text-anchor="middle" font-weight="bold" >peak set {2, 4, 7}</text>
+<line x1="480.0" y1="216.0" x2="870.0" y2="216.0" stroke="#8a969d" stroke-width="1.2"/>
+<rect x="512.7" y="215.9" width="8.4" height="0.1" fill="#a9b4bb"/>
+<rect x="523.2" y="215.5" width="8.4" height="0.5" fill="#a9b4bb"/>
+<rect x="533.8" y="214.5" width="8.4" height="1.5" fill="#a9b4bb"/>
+<rect x="544.3" y="212.3" width="8.4" height="3.7" fill="#a9b4bb"/>
+<rect x="554.8" y="208.5" width="8.4" height="7.5" fill="#a9b4bb"/>
+<rect x="565.4" y="202.5" width="8.4" height="13.5" fill="#a9b4bb"/>
+<rect x="575.9" y="193.9" width="8.4" height="22.1" fill="#a9b4bb"/>
+<rect x="586.5" y="182.4" width="8.4" height="33.6" fill="#a9b4bb"/>
+<rect x="597.0" y="168.1" width="8.4" height="47.9" fill="#a9b4bb"/>
+<rect x="607.5" y="151.6" width="8.4" height="64.4" fill="#a9b4bb"/>
+<rect x="618.1" y="133.8" width="8.4" height="82.2" fill="#a9b4bb"/>
+<rect x="628.6" y="116.1" width="8.4" height="99.9" fill="#a9b4bb"/>
+<rect x="639.2" y="100.1" width="8.4" height="115.9" fill="#a9b4bb"/>
+<rect x="649.7" y="87.2" width="8.4" height="128.8" fill="#a9b4bb"/>
+<rect x="660.2" y="78.9" width="8.4" height="137.1" fill="#a9b4bb"/>
+<rect x="670.8" y="76.0" width="8.4" height="140.0" fill="#a9b4bb"/>
+<rect x="681.3" y="78.9" width="8.4" height="137.1" fill="#a9b4bb"/>
+<rect x="691.9" y="87.2" width="8.4" height="128.8" fill="#a9b4bb"/>
+<rect x="702.4" y="100.1" width="8.4" height="115.9" fill="#a9b4bb"/>
+<rect x="712.9" y="116.1" width="8.4" height="99.9" fill="#a9b4bb"/>
+<rect x="723.5" y="133.8" width="8.4" height="82.2" fill="#a9b4bb"/>
+<rect x="734.0" y="151.6" width="8.4" height="64.4" fill="#a9b4bb"/>
+<rect x="744.6" y="168.1" width="8.4" height="47.9" fill="#a9b4bb"/>
+<rect x="755.1" y="182.4" width="8.4" height="33.6" fill="#a9b4bb"/>
+<rect x="765.6" y="193.9" width="8.4" height="22.1" fill="#a9b4bb"/>
+<rect x="776.2" y="202.5" width="8.4" height="13.5" fill="#a9b4bb"/>
+<rect x="786.7" y="208.5" width="8.4" height="7.5" fill="#a9b4bb"/>
+<rect x="797.3" y="212.3" width="8.4" height="3.7" fill="#a9b4bb"/>
+<rect x="807.8" y="214.5" width="8.4" height="1.5" fill="#a9b4bb"/>
+<rect x="818.4" y="215.5" width="8.4" height="0.5" fill="#a9b4bb"/>
+<rect x="828.9" y="215.9" width="8.4" height="0.1" fill="#a9b4bb"/>
+<text x="485.3" y="232.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >0</text>
+<text x="548.5" y="232.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >6</text>
+<text x="611.8" y="232.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >12</text>
+<text x="675.0" y="232.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >18</text>
+<text x="738.2" y="232.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >24</text>
+<text x="801.5" y="232.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >30</text>
+<text x="864.7" y="232.0" font-size="10" fill="#6b7780" text-anchor="middle" font-weight="normal" >36</text>
+<text x="675.0" y="60.0" font-size="14" fill="#26323a" text-anchor="middle" font-weight="bold" >peak set {2, 5, 7}</text>
+<text x="450.0" y="262.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="normal" >length</text>
+<text x="450.0" y="288.0" font-size="14" fill="#26323a" text-anchor="middle" font-weight="normal" >The two bar charts are identical, number for number.</text>
+</svg>
