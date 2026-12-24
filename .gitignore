@@ -1,0 +1,20 @@
+# Credentials for the optional Google Sheets export. Never commit these.
+creds.json
+*credentials*.json
+*service_account*.json
+
+# Downloaded copies of the sheet include the author cell of the sheet
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+venv/
+.venv/
+
+# Local cache of brute-force tables (see SYMGROUPS_CACHE)
+.cache/

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "symgroups"
+version = "1.0.0"
+description = "Length distributions of permutations with a fixed peak set or pinnacle set"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+sheet = ["openpyxl>=3.1", "gspread>=6"]
+test = ["pytest>=7", "openpyxl>=3.1"]
+
+[tool.setuptools]
+packages = ["symgroups"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,6 @@
+numpy>=1.24
+openpyxl>=3.1
+pytest>=7
+
+# Only for the optional Google Sheets export (python -m symgroups export-sheet):
+# gspread>=6
