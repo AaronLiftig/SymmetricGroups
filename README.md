@@ -1,8 +1,6 @@
 # SymmetricGroups
 
-How is the length of a permutation distributed once its peak set or its pinnacle set is fixed? In 2019, as an undergraduate, I computed these distributions for every permutation group S_n with n from 3 to 10, laid them out in a [Google Sheet](https://docs.google.com/spreadsheets/d/1s9cs7yTAHibGVSuVyzM0xjJRaYs3-RtTjm1MlKPQG1U/edit?usp=sharing), and colour-coded the patterns I noticed. This repository holds the code behind the sheet, rewritten as a small Python package, together with checks of every pattern up to n = 20 and short proofs of the ones that can be proved.
-
-<!-- Portfolio link: to be added by the owner. -->
+How is the length of a permutation distributed once its peak set or its pinnacle set is fixed? In 2019, as an undergraduate, I computed these distributions for every permutation group S_n with n from 3 to 10, laid them out in a [Google Sheet](https://docs.google.com/spreadsheets/d/1s9cs7yTAHibGVSuVyzM0xjJRaYs3-RtTjm1MlKPQG1U/edit?usp=sharing), and color-coded the patterns I noticed. This repository holds the code behind the sheet, rewritten as a small Python package, together with checks of every pattern up to n = 20 and short proofs of the ones that can be proved. The tables, the colors and the patterns are from 2019. The package, the proofs and the checks were added in December 2026.
 
 ## Contents
 
@@ -38,7 +36,7 @@ Shape words used below. A row is **palindromic** if it reads the same backwards,
 
 [Symmetric Groups by Aaron Liftig](https://docs.google.com/spreadsheets/d/1s9cs7yTAHibGVSuVyzM0xjJRaYs3-RtTjm1MlKPQG1U/edit?usp=sharing) has three tabs.
 
-**Peak.** The rows K_n(S) for every peak set and every n from 3 to 10, 85 rows in all. A peak set and its reverse, the set you get by sending position i to n + 1 - i, always have the same row, so they share one row of the sheet, labelled for example `[2] [5]`. Colours:
+**Peak.** The rows K_n(S) for every peak set and every n from 3 to 10, 85 rows in all. A peak set and its reverse, the set you get by sending position i to n + 1 - i, always have the same row, so they share one row of the sheet, labelled for example `[2] [5]`. Colors:
 
 * Yellow marks the central coefficient or coefficients of a row.
 * In the block of columns AW to BC, a yellow row and a cyan row add up to a green row, coefficient by coefficient. There are ten such triples, for n = 5 to 8. Magenta cells in column AW count the triples for each n.
@@ -46,13 +44,13 @@ Shape words used below. A row is **palindromic** if it reads the same backwards,
 * Further down, rows 107 to 147 hold the differences K_n(S) - K_(n-1)(S). Magenta cells mark coefficients where the difference is not symmetric.
 * A side table counts peak sets up to reversal by their number of peaks and links the OEIS sequences A001224, A102526, A140106, A194211 and A005993.
 
-**Pinnacle.** The rows Q_n(P) for every pinnacle set and every n from 3 to 10, 272 rows. Within each n the rows are sorted by their central coefficient. The label colour records the shape of the row:
+**Pinnacle.** The rows Q_n(P) for every pinnacle set and every n from 3 to 10, 272 rows. Within each n the rows are sorted by their central coefficient. The label color records the shape of the row:
 
 * green: unimodal;
-* orange: not unimodal, with a local maximum in the centre;
-* cyan: not unimodal, with a local minimum in the centre.
+* orange: not unimodal, with a local maximum in the center;
+* cyan: not unimodal, with a local minimum in the center.
 
-**PinnacleModePatterns.** The pinnacle sets of each n in the same order and colours, with the number of sets of each colour. Together with the empty set they add up to the binomial coefficient of n - 1 and the integer part of (n - 1)/2, which is OEIS A001405.
+**PinnacleModePatterns.** The pinnacle sets of each n in the same order and colors, with the number of sets of each color. Together with the empty set they add up to the binomial coefficient of n - 1 and the integer part of (n - 1)/2, which is OEIS A001405.
 
 In the Peak rows for n = 7 and 8, and the Pinnacle rows for n = 6, 7 and 8, the right half of most rows is a formula that copies the left half. In those rows the sheet assumes the row is palindromic and does not show it. The other rows hold plain values.
 
@@ -83,7 +81,7 @@ Write [n] for the row 1 1 1 ... 1 with n ones, and write S + 1 for the set obtai
 
 *Proof.* For (a), write a permutation of n letters as w = a w', where w' is the rest relabelled to a permutation of n - 1 letters. The first letter a adds a - 1 inversions, so the length is a - 1 plus the length of w'. A peak of w at position i of at least 3 is a peak of w' at position i - 1. Position 2 of w is a peak only if w(2) > w(3). When w' has a peak at position 2 we have w(2) < w(3), so position 2 is not a peak of w. Hence w has peak set S + 1 exactly when w' has peak set S, whatever a is, and summing over a = 1, ..., n gives the factor [n]. For (b), write w = w'' b with last letter b. The last letter adds n - b inversions. Whether a position up to n - 2 is a peak depends only on the first n - 1 letters. So the permutations whose first n - 1 letters have peak set S are exactly those with peak set S or S with n - 1 added, and summing over b gives [n]. Part (c) combines (a) and (b). ∎
 
-Seven of the ten coloured triples in the sheet are instances of (c), after reversing some of the sets. One example is K_5({2}) + K_5({2, 4}) = K_5({3}). The other three are explained by the following conjecture.
+Seven of the ten colored triples in the sheet are instances of (c), after reversing some of the sets. One example is K_5({2}) + K_5({2, 4}) = K_5({3}). The other three are explained by the following conjecture.
 
 **Conjecture A.** For every n of at least 7, K_n({2, n-1}) + K_n({2, 4, n-1}) = K_n({2, 5}). It holds for every n from 7 to 20. Two of the remaining triples are the cases n = 7 and n = 8. The third, K_8({2, 6}) + K_8({2, 4, 6}) = K_8({3, 6}), is the n = 7 case shifted by Proposition 2(a).
 
@@ -140,9 +138,9 @@ The numbers of different rows for n = 1 to 15 are 1, 1, 2, 2, 4, 5, 9, 12, 20, 2
 
 ### Pinnacle rows
 
-Pinnacle rows are palindromic by Proposition 1, but many are not unimodal. The sheet colours every row by shape, and the same classification is computed by this package. Counts for non-empty pinnacle sets:
+Pinnacle rows are palindromic by Proposition 1, but many are not unimodal. The sheet colors every row by shape, and the same classification is computed by this package. Counts for non-empty pinnacle sets:
 
-| n | pinnacle sets | unimodal | peak in centre | valley in centre |
+| n | pinnacle sets | unimodal | peak in center | valley in center |
 |---|---|---|---|---|
 | 3 | 2 | 1 | 0 | 0 |
 | 4 | 3 | 1 | 0 | 1 |
@@ -180,10 +178,10 @@ An independent recomputation, by two different methods, agrees with 12,926 of th
 Effects on what the sheet reports:
 
 * The S10 sum-relation counts in AW72 and AX72 read 12 and 10. They are right for the values in the sheet and become 19 and 17 once the entries above are corrected.
-* The S7 label {3} in the Pinnacle tab is coloured green, because its wrong values look unimodal. The correct row 0, 1, 1, 0, 1, 2, 2, 2, ... is not unimodal. This is the only label colour out of 264 that disagrees with the rule.
-* In PinnacleModePatterns the counts for n = 7 read 6 unimodal, 5 with a peak in the centre and 8 with a valley. They should be 5, 6 and 8. For n = 9 two listed sets have swapped colours, {4, 6, 8} and {5, 6, 9}, with no effect on the counts.
+* The S7 label {3} in the Pinnacle tab is colored green, because its wrong values look unimodal. The correct row 0, 1, 1, 0, 1, 2, 2, 2, ... is not unimodal. This is the only label color out of 264 that disagrees with the rule.
+* In PinnacleModePatterns the counts for n = 7 read 6 unimodal, 5 with a peak in the center and 8 with a valley. They should be 5, 6 and 8. For n = 9 two listed sets have swapped colors, {4, 6, 8} and {5, 6, 9}, with no effect on the counts.
 
-Everything else matches: all the other cells, the ten coloured sum triples, the ten difference rows and the side table counts.
+Everything else matches: all the other cells, the ten colored sum triples, the ten difference rows and the side table counts.
 
 ## Quick start
 
@@ -229,7 +227,7 @@ Set `SYMGROUPS_CACHE` to a folder to keep brute-force results between runs.
 `python -m symgroups export-sheet` writes a table into a worksheet, as the 2019 script did. It needs `pip install gspread` and the key file of a Google service account, whose e-mail address must have edit access to the spreadsheet. The key file is read from `--credentials` or from the environment variable `SYMGROUPS_CREDENTIALS`. It is never part of the repository, and `.gitignore` excludes the usual names. Try `--dry-run` first. The call to Google has not been run against a live sheet since the rewrite. The row building and the requests it makes are tested with a stand-in worksheet.
 
     python -m symgroups export-sheet --kind pinnacle --n 9 --dry-run
-    python -m symgroups export-sheet --kind pinnacle --n 9 --spreadsheet "My copy" --start-row 100 --colour
+    python -m symgroups export-sheet --kind pinnacle --n 9 --spreadsheet "My copy" --start-row 100 --color
 
 ## Tests and checks
 
@@ -239,7 +237,7 @@ The tests use hand-derived rows for n = 3 and 4, the number of peak sets, the nu
 
     python -m checks
 
-This runs every check behind the claims above in about one to two minutes: the known theorem and Propositions 1 to 5 for all n up to 20 for peaks and 10 for pinnacles, Conjectures A, B and C up to n = 20, the counts in the tables, and the ten coloured triples. It prints one PASS or FAIL line for each and exits with a non-zero status if any fail. `--peak-max` and `--pinnacle-max` change the bounds, and `--sheet FILE.xlsx` adds a comparison with a downloaded copy of the sheet.
+This runs every check behind the claims above in about one to two minutes: the known theorem and Propositions 1 to 5 for all n up to 20 for peaks and 10 for pinnacles, Conjectures A, B and C up to n = 20, the counts in the tables, and the ten colored triples. It prints one PASS or FAIL line for each and exits with a non-zero status if any fail. `--peak-max` and `--pinnacle-max` change the bounds, and `--sheet FILE.xlsx` adds a comparison with a downloaded copy of the sheet.
 
 A passing check on a bounded range is not a proof. The propositions are proved above, and the conjectures are not.
 
