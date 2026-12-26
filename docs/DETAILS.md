@@ -106,7 +106,7 @@ In the Peak rows for n = 7 and 8, and the Pinnacle rows for n = 6, 7 and 8, the 
 Each item says what is claimed and how sure it is. The labels mean:
 
 * **Known** is a published theorem.
-* **Proved** means a proof is given below. Each is short and elementary, and each was also tested on every case within the stated bound.
+* **Proved** means a proof is given below. Each is short and elementary, and each was also tested on every case within the stated bound. The propositions are also proved in Lean, in the [lean](../lean/README.md) folder.
 * **Conjecture** means it holds in every case I checked and I have no proof.
 
 All checks run from `python -m checks`, described below. By default peak rows are checked for n up to 20 and pinnacle rows for n up to 10. Pinnacle rows come from brute force over all permutations, which takes about two minutes for n = 11 and about twenty for n = 12. The pinnacle counts for n = 11 and 12 below were checked with `--pinnacle-max 12`.
@@ -128,11 +128,19 @@ Write [n] for the row 1 1 1 ... 1 with n ones, and write S + 1 for the set obtai
 
 *Proof.* For (a), write a permutation of n letters as w = a w', where w' is the rest relabelled to a permutation of n - 1 letters. The first letter a adds a - 1 inversions, so the length is a - 1 plus the length of w'. A peak of w at position i of at least 3 is a peak of w' at position i - 1. Position 2 of w is a peak only if w(2) > w(3). When w' has a peak at position 2 we have w(2) < w(3), so position 2 is not a peak of w. Hence w has peak set S + 1 exactly when w' has peak set S, whatever a is, and summing over a = 1, ..., n gives the factor [n]. For (b), write w = w'' b with last letter b. The last letter adds n - b inversions. Whether a position up to n - 2 is a peak depends only on the first n - 1 letters. So the permutations whose first n - 1 letters have peak set S are exactly those with peak set S or S with n - 1 added, and summing over b gives [n]. Part (c) combines (a) and (b). ∎
 
-Seven of the ten colored triples in the sheet are instances of (c), after reversing some of the sets. One example is K_5({2}) + K_5({2, 4}) = K_5({3}). The other three are explained by the following conjecture.
+Seven of the ten colored triples in the sheet are instances of (c), after reversing some of the sets. One example is K_5({2}) + K_5({2, 4}) = K_5({3}). The other three are explained by Proposition 6, which is numbered last because it was proved last.
 
-**Conjecture A.** For every n of at least 7, K_n({2, n-1}) + K_n({2, 4, n-1}) = K_n({2, 5}). It holds for every n from 7 to 20. Two of the remaining triples are the cases n = 7 and n = 8. The third, K_8({2, 6}) + K_8({2, 4, 6}) = K_8({3, 6}), is the n = 7 case shifted by Proposition 2(a).
+**Proposition 6, proved.** Let R be a non-empty peak set with largest element r, and let n be at least r + 5. Then K_n(R with n-1 added) + K_n(R with r+2 and n-1 added) = K_n(R with r+3 added).
 
-Most sum relations for larger n are not explained. At n = 15 there are 806 relations among the rows and only 89 follow from Proposition 2, directly or by shifting. A description of all of them is open.
+*Proof.* For a cut k, let C_n(k) be the row of the permutations of n letters whose first k letters have peak set R and which have no peak after position k + 1. Let D_n(k) be the same row without the condition on the first k letters. Rearranging the first k letters changes neither the letters behind them nor the peaks after position k + 1, and the inversions inside the first k letters add to the rest. So C_n(k) is K_k(R) times a row B_n(k) that does not depend on R, and D_n(k) is [k]! B_n(k), where [k]! = [1][2]...[k] is the row of all permutations of k letters.
+
+Removing the first letter of a permutation of n letters moves every later position down by one, so D_n(k+1) = [n] D_(n-1)(k) for k at least 1. Take k = r + 1. Position k cannot be a peak next to the peak at r, so the letter after the first k is free and K_(k+1)(R) = [k+1] K_k(R). Together these give C_n(k+1) = [n] C_(n-1)(k).
+
+Now read off both sides. After a peak at r the next possible peak is at r + 2. So C_n(r+2) = K_n(R) + K_n(R with r+2) + K_n(R with r+3), and C_(n-1)(r+1) = K_(n-1)(R) + K_(n-1)(R with r+2). By Proposition 2(b), which applies because r + 2 is at most n - 3, multiplying the second by [n] gives K_n(R) + K_n(R with n-1) + K_n(R with r+2) + K_n(R with r+2 and n-1). Comparing the two sides proves the claim. ∎
+
+For R = {2} it says that K_n({2, n-1}) + K_n({2, 4, n-1}) = K_n({2, 5}) for every n of at least 7. Two of the remaining triples are the cases n = 7 and n = 8. The third, K_8({2, 6}) + K_8({2, 4, 6}) = K_8({3, 6}), is the n = 7 case shifted by Proposition 2(a), after reversing two of the sets.
+
+Most sum relations for larger n are not explained. At n = 15 there are 806 relations among the rows. Of these, 89 follow from Proposition 2, directly or by shifting, and 234 follow once Proposition 6 is used too. A description of all of them is open.
 
 ### Different peak sets with the same row
 
@@ -200,11 +208,11 @@ Pinnacle rows are palindromic by Proposition 1, but many are not unimodal. The s
 | 11 | 252 | 76 | 80 | 95 |
 | 12 | 462 | 138 | 146 | 177 |
 
-The empty set has the row that is the product of 1 + q^k for k = 1, ..., n - 1. It is unimodal for every n and is counted only in the second column. The three sequences of counts are not in the OEIS as far as I found.
+The empty set has the row that is the product of 1 + q^k for k = 1, ..., n - 1. It is unimodal for every n, a classical result with an elementary proof by Proctor (see [Related work](#related-work)), and is counted only in the second column. The three sequences of counts are not in the OEIS as far as I found.
 
 **Open question.** For which pinnacle sets P and which n is Q_n(P) unimodal? The sheet answers this for n up to 10 and the table above extends the answer to 12. A general answer is open. Proposition 5 reduces it to sets with the largest element equal to n, plus the effect of repeated factors.
 
-**Proposition 5, proved.** If n is not in P, then Q_n(P) = (1 + q^(n-1)) Q_(n-1)(P). Hence, if m is the largest element of P and n is at least m, Q_n(P) is Q_m(P) times the product of 1 + q^k for k = m, ..., n - 1.
+**Proposition 5, proved.** If n is at least 2 and n is not in P, then Q_n(P) = (1 + q^(n-1)) Q_(n-1)(P). Hence, if m is the largest element of P and n is at least m, Q_n(P) is Q_m(P) times the product of 1 + q^k for k = m, ..., n - 1.
 
 *Proof.* If n is not a pinnacle, it is not at an interior position, because an interior n would be a peak. So the permutation is n w' or w' n, with w' a permutation of n - 1 letters. The neighbour of n is smaller than n in both cases, so the pinnacle set of the permutation is the pinnacle set of w'. Putting n first adds n - 1 inversions and putting it last adds none. ∎
 
@@ -284,9 +292,9 @@ The tests use hand-derived rows for n = 3 and 4, the number of peak sets, the nu
 
     python -m checks
 
-This runs every check behind the claims above in about one to two minutes: the known theorem and Propositions 1 to 5 for all n up to 20 for peaks and 10 for pinnacles, Conjectures A, B and C up to n = 20, the counts in the tables, and the ten colored triples. It prints one PASS or FAIL line for each and exits with a non-zero status if any fail. `--peak-max` and `--pinnacle-max` change the bounds, and `--sheet FILE.xlsx` adds a comparison with a downloaded copy of the sheet.
+This runs every check behind the claims above in about one to two minutes: the known theorem and Propositions 1 to 5 for all n up to 20 for peaks and 10 for pinnacles, Proposition 6 and Conjectures B and C up to n = 20, the counts in the tables, and the ten colored triples. It prints one PASS or FAIL line for each and exits with a non-zero status if any fail. `--peak-max` and `--pinnacle-max` change the bounds, and `--sheet FILE.xlsx` adds a comparison with a downloaded copy of the sheet.
 
-A passing check on a bounded range is not a proof. The propositions are proved above, and the conjectures are not.
+A passing check on a bounded range is not a proof. The propositions are proved above and in Lean, and the conjectures are not proved.
 
 ## Layout of the repository
 
@@ -302,6 +310,7 @@ A passing check on a bounded range is not a proof. The propositions are proved a
       cli.py             python -m symgroups
     checks/              one module per group of claims; python -m checks runs them all
     tests/               pytest
+    lean/                the propositions proved in Lean 4 with Mathlib
 
 The first version of this repository, from October 2019 to February 2020, held a SageMath notebook and several scripts. This version replaces them. They remain in the git history up to commit `d83f5e5`.
 
@@ -313,4 +322,5 @@ Other references:
 
 * R. Davis, S. A. Nelson, T. K. Petersen and B. E. Tenner, The pinnacle set of a permutation, Discrete Math. 341 (2018), arXiv:1704.05494. This defines pinnacle sets.
 * C. Gaetz and Y. Gao, On q-analogs of descent and peak polynomials, arXiv:1912.04933. This proves that the peak rows are palindromic.
+* R. A. Proctor, Solution of two difficult combinatorial problems with linear algebra, Amer. Math. Monthly 89 (1982). This proves that the product of 1 + q^k is unimodal.
 * S. Billey, K. Burdzy and B. E. Sagan, Permutations with given peak set, J. Integer Seq. 16 (2013).

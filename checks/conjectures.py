@@ -1,4 +1,4 @@
-"""Checks of the three conjectures (A, B, C in the README) up to a bound.
+"""Checks of the two conjectures (B and C in docs/DETAILS.md) up to a bound.
 
 These are tests on every case up to the bound, not proofs.
 """
@@ -6,18 +6,6 @@ from symgroups import peak_table
 from symgroups.patterns import difference, is_log_concave, is_symmetric_difference, is_unimodal
 
 from . import Result
-
-
-def conjecture_a(n_max):
-    """K_n({2, n-1}) + K_n({2, 4, n-1}) = K_n({2, 5}) for n >= 7."""
-    failures = []
-    for n in range(7, n_max + 1):
-        t = peak_table(n)
-        total = [x + y for x, y in zip(t[(2, n - 1)], t[(2, 4, n - 1)])]
-        if total != t[(2, 5)]:
-            failures.append(n)
-    return Result("Conjecture A: K_n({2,n-1}) + K_n({2,4,n-1}) = K_n({2,5}), 7 <= n <= %d" % n_max,
-                  not failures, "failures at n = %s" % failures)
 
 
 def conjecture_b(n_max):
@@ -55,4 +43,4 @@ def conjecture_c(n_max):
 
 
 def run(peak_max, pin_max):
-    return [conjecture_a(peak_max), conjecture_b(peak_max)] + conjecture_c(peak_max)
+    return [conjecture_b(peak_max)] + conjecture_c(peak_max)

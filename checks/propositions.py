@@ -1,4 +1,4 @@
-"""Checks of the proved statements (Propositions 1 to 5 in the README).
+"""Checks of the proved statements (Propositions 1 to 6 in docs/DETAILS.md).
 
 Each statement is proved in the README. These checks test it on every case up to
 the given bounds, which catches a misstatement but is not a proof.
@@ -136,6 +136,19 @@ def proposition_5(pin_max):
     return Result("Prop 5: Q_n(P) = (1 + q^(n-1)) Q_{n-1}(P) for n not in P, n <= %d" % pin_max, ok, "%d cases" % cases)
 
 
+def proposition_6(n_max):
+    """K_n(R+{n-1}) + K_n(R+{r+2, n-1}) = K_n(R+{r+3}) with r = max R and n >= r + 5."""
+    ok, cases = True, 0
+    for n in range(7, n_max + 1):
+        t = peak_table(n)
+        for R in t:
+            if R and max(R) + 5 <= n:
+                r = max(R)
+                cases += 1
+                ok &= add(t[R + (n - 1,)], t[R + (r + 2, n - 1)]) == t[R + (r + 3,)]
+    return Result("Prop 6: K_n(R+{n-1}) + K_n(R+{r+2,n-1}) = K_n(R+{r+3}), n <= %d" % n_max, ok, "%d cases" % cases)
+
+
 def last_letter_reading(n_max=8):
     """K_n(S) - K_{n-1}(S) counts permutations of [n] with peak set S and last letter not n."""
     ok = True
@@ -164,5 +177,6 @@ def run(peak_max, pin_max):
     results.append(proposition_3(peak_max))
     results += proposition_4(peak_max)
     results.append(proposition_5(pin_max))
+    results.append(proposition_6(peak_max))
     results.append(last_letter_reading())
     return results

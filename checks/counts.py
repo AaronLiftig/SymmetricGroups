@@ -44,10 +44,13 @@ def explanation_of_relations(peak_max):
     for n in sorted({9, 10, 11, 12, 15} & set(tables)):
         total, explained = count_unexplained(tables, n)
         detail.append("n=%d: %d of %d explained" % (n, explained, total))
-    # The total at n = 15 is the number quoted in the README.
+    # The total at n = 15 is the number quoted in docs/DETAILS.md.
     if top >= 15:
         total, explained = count_unexplained(tables, 15)
-        ok = total == 806
+        ok = (total, explained) == (806, 89)
+        total, explained = count_unexplained(tables, 15, with_prop_6=True)
+        ok &= explained == 234
+        detail.append("n=15 with Proposition 6: %d of %d" % (explained, total))
     else:
         ok = True
     return Result("Share of sum relations explained by Proposition 2 and lifting", ok, "; ".join(detail))
@@ -73,7 +76,7 @@ def sheet_triples():
                    if (frozenset([canonical(a, n), canonical(b, n)]), canonical(c, n)) not in explained[n]]
     expected = [(7, (2, 6), (2, 4, 6), (2, 5)), (8, (2, 7), (2, 4, 7), (2, 5)), (8, (2, 6), (2, 4, 6), (3, 6))]
     return [Result("All ten coloured triples of the Peak tab are true sum relations", holds, ""),
-            Result("Seven of them follow from Proposition 2, the other three are the n = 7 and 8 cases of Conjecture A and the shift of the n = 7 case",
+            Result("Seven of them follow from Proposition 2, the other three are the n = 7 and 8 cases of Proposition 6 and the shift of the n = 7 case",
                    unexplained == expected, "unexplained: %s" % unexplained)]
 
 

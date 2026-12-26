@@ -103,7 +103,11 @@ def test_proposition_5_removing_the_largest_value(n):
             assert row == expected
 
 
-def test_conjecture_a_small_n():
+def test_proposition_6_small_n():
     for n in range(7, 14):
         t = peak_table(n)
         assert [a + b for a, b in zip(t[(2, n - 1)], t[(2, 4, n - 1)])] == t[(2, 5)]
+        for R in t:
+            if R and max(R) + 5 <= n:
+                left = [a + b for a, b in zip(t[R + (n - 1,)], t[R + (max(R) + 2, n - 1)])]
+                assert left == t[R + (max(R) + 3,)]

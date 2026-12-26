@@ -16,5 +16,8 @@ dist/
 venv/
 .venv/
 
+# Lean build files
+.lake/
+
 # Local cache of brute-force tables (see SYMGROUPS_CACHE)
 .cache/

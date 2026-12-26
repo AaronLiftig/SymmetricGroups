@@ -137,7 +137,7 @@ def shift(S):
 
 def instances_of_sum_rule(table, n):
     """Relations of the form K_n(S) + K_n(S + {n-1}) = K_n(S + 1), with 2 in S and
-    max S <= n - 3 (Proposition 3), as sets of canonical triples."""
+    max S <= n - 3 (Proposition 2), as sets of canonical triples."""
     out = set()
     for S in table:
         if S and 2 in S and max(S) <= n - 3:
@@ -146,13 +146,26 @@ def instances_of_sum_rule(table, n):
     return out
 
 
-def explained_relations(tables_by_n, n_max):
-    """For each n, the set of sum relations that follow from Proposition 3.
+def instances_of_prop_6(table, n):
+    """Relations K_n(R + {n-1}) + K_n(R + {r+2, n-1}) = K_n(R + {r+3}), with r = max R
+    and n >= r + 5 (Proposition 6), as sets of canonical triples."""
+    out = set()
+    for R in table:
+        if R and max(R) + 5 <= n:
+            r = max(R)
+            a, b, c = canonical(R + (n - 1,), n), canonical(R + (r + 2, n - 1), n), canonical(R + (r + 3,), n)
+            out.add((frozenset([a, b]), c))
+    return out
+
+
+def explained_relations(tables_by_n, n_max, with_prop_6=False):
+    """For each n, the set of sum relations that follow from Proposition 2, and
+    from Proposition 6 as well if ``with_prop_6`` is true.
 
     A relation is explained if it is an instance of the sum rule, or if it is the
     lift of an explained relation in S_{n-1}: when 2 lies in all three sets,
     shifting every set by one multiplies each row by the same factor [n]_q
-    (Proposition 3(a)). Sets may be replaced by their reverses throughout.
+    (Proposition 2(a)). Sets may be replaced by their reverses throughout.
 
     ``tables_by_n`` maps n to a peak table. Returns ``{n: {relation: 'rule'|'lift'}}``
     where a relation is ``(frozenset({A, B}), C)`` in canonical form.
@@ -167,6 +180,9 @@ def explained_relations(tables_by_n, n_max):
     explained = {}
     for n in range(3, n_max + 1):
         found = {rel: "rule" for rel in instances_of_sum_rule(tables_by_n[n], n)}
+        if with_prop_6:
+            for rel in instances_of_prop_6(tables_by_n[n], n):
+                found.setdefault(rel, "rule")
         for (pair, c), _ in explained.get(n - 1, {}).items():
             first, second = sorted(pair)[0], sorted(pair)[-1]
             for A in both(first, n - 1):
@@ -178,9 +194,9 @@ def explained_relations(tables_by_n, n_max):
     return explained
 
 
-def count_unexplained(tables_by_n, n):
+def count_unexplained(tables_by_n, n, with_prop_6=False):
     """``(total, explained)`` counts of sum relations in S_n, explained as above."""
-    explained = explained_relations(tables_by_n, n)[n]
+    explained = explained_relations(tables_by_n, n, with_prop_6)[n]
     relations = sum_relations(tables_by_n[n], n)
     hit = sum(1 for a, b, c in relations
               if (frozenset([a, b]), c) in explained)
