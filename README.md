@@ -23,7 +23,7 @@ Now take every shuffle with the same peaks and count how many have each length. 
 
   ![Bar chart of the row 0 1 1 0 1 1 0 with the empty middle bar shaded.](docs/img/e-pinnacle-dip.svg)
 
-- **Some rows add up to other rows**, and some different peak patterns give exactly the same row. Short proofs, also checked in [Lean](lean/README.md), explain some of these.
+- **Some rows add up to other rows**, and some different peak patterns give exactly the same row. Short proofs, also checked in Lean, explain some of these.
 
   ![Three bar charts: the row for peak set {2} plus the row for {2, 5} equals the row for {3}, n = 6.](docs/img/f-sum-relation.svg)
 

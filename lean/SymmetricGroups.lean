@@ -1,5 +1,0 @@
-import SymmetricGroups.Length
-import SymmetricGroups.Remarks
-import SymmetricGroups.Rows
-import SymmetricGroups.SumRelations
-import SymmetricGroups.Symmetry
