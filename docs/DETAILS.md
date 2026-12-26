@@ -106,7 +106,7 @@ In the Peak rows for n = 7 and 8, and the Pinnacle rows for n = 6, 7 and 8, the 
 Each item says what is claimed and how sure it is. The labels mean:
 
 * **Known** is a published theorem.
-* **Proved** means a proof is given below. Each is short and elementary, and each was also tested on every case within the stated bound. The propositions are also proved in Lean, in the [lean](../lean/README.md) folder.
+* **Proved** means a proof is given below. Each is short and elementary, and each was also tested on every case within the stated bound. The propositions are also proved in Lean 4. Those proofs are kept with my other Lean proofs in a separate repository, `math-research`, which is not public yet. An earlier copy is in the git history of this repository, at commit `64e4f82`.
 * **Conjecture** means it holds in every case I checked and I have no proof.
 
 All checks run from `python -m checks`, described below. By default peak rows are checked for n up to 20 and pinnacle rows for n up to 10. Pinnacle rows come from brute force over all permutations, which takes about two minutes for n = 11 and about twenty for n = 12. The pinnacle counts for n = 11 and 12 below were checked with `--pinnacle-max 12`.
@@ -310,7 +310,6 @@ A passing check on a bounded range is not a proof. The propositions are proved a
       cli.py             python -m symgroups
     checks/              one module per group of claims; python -m checks runs them all
     tests/               pytest
-    lean/                the propositions proved in Lean 4 with Mathlib
 
 The first version of this repository, from October 2019 to February 2020, held a SageMath notebook and several scripts. This version replaces them. They remain in the git history up to commit `d83f5e5`.
 
