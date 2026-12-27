@@ -26,7 +26,7 @@ Now fix a peak set, say {2}, and look at all the permutations that have exactly 
 
 *All 24 permutations of 4, grouped by peak set. Counting the lengths within a group gives one row of the table.*
 
-Two words describe the shape of a row. It is **palindromic** if it reads the same backwards. It is **unimodal** if it rises to a single high point and then falls, with no dips along the way.
+Two words describe the shape of a row. It is **palindromic** if it reads the same backwards. It is **unimodal** if it is weakly increasing up to some point and weakly decreasing from there. A plateau at the top is allowed.
 
 ![Bar chart of the row for peak set {2, 4} with n = 6, symmetric about a dashed center line.](img/d-peak-row.svg)
 
@@ -220,7 +220,7 @@ Taking each of the 69 non-empty pinnacle sets with largest element at most 9 and
 
 ## Known errors in the sheet
 
-An independent recomputation, by two different methods, agrees with 12,926 of the 12,945 table cells. The other 19 cells are entry errors in five rows. The sheet itself is unchanged, so it stays as it was in 2019, and `check-sheet` lists the cells.
+An independent recomputation agrees with 12,926 of the 12,945 physical cells in the main tables. The other 19 cells are entry errors in five rows. `check-sheet` can print 20 mismatches for this historical workbook because it compares a shared row against each named set. It reads the main table ranges and checks the labeled rows present there. The workbook test also asserts the expected row and comparison counts.
 
 | Tab and cells | n and set | In the sheet | Correct |
 |---|---|---|---|
@@ -315,7 +315,7 @@ The first version of this repository, from October 2019 to February 2020, held a
 
 ## Related work
 
-This work was part of a project with the authors of arXiv:2001.07325 (Diaz-Lopez, Harris, Huang, Insko, Nilsen, 2020), which studies the same distributions. Its Conjecture 1 and Problem 6.4 concern the patterns tabulated here. The row sums of the Pinnacle rows for n = 8 equal the 35 totals in its Table 3, which `python -m checks` confirms.
+This work was part of a project with the authors of [arXiv:2001.07325](https://arxiv.org/abs/2001.07325) (Diaz-Lopez, Harris, Huang, Insko, Nilsen, 2020), which studies the same distributions. Its Conjecture 1 and Problem 6.4 concern the patterns tabulated here. The row sums of the pinnacle rows for n = 8 equal the 35 totals in its Table 3, which `python -m checks` confirms. [Davis, Nelson, Petersen and Tenner](https://arxiv.org/abs/1704.05494) introduced pinnacle sets.
 
 Other references:
 

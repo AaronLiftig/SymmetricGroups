@@ -18,7 +18,7 @@ Now take every shuffle with the same peaks and count how many have each length. 
 
 ## What the rows show
 
-- **They read the same forwards and backwards.** For rows grouped by peak position this was proved in 2019 by Gaetz and Gao.
+- **They read the same forwards and backwards.** For rows grouped by peak position this follows from [Gaetz and Gao, Corollary 10](https://arxiv.org/abs/1912.04933) (2019 preprint, published 2021).
 - **Rows grouped by peak value can dip in the middle.** When they do and when they don't is still an open question.
 
   ![Bar chart of the row 0 1 1 0 1 1 0 with the empty middle bar shaded.](docs/img/e-pinnacle-dip.svg)
@@ -36,5 +36,5 @@ Now take every shuffle with the same peaks and count how many have each length. 
 ## More
 
 - [Full details](docs/DETAILS.md): definitions, every pattern with its proof or status, known errors in the sheet, and how to use the code.
-- [The 2019 tables](https://docs.google.com/spreadsheets/d/1s9cs7yTAHibGVSuVyzM0xjJRaYs3-RtTjm1MlKPQG1U/edit?usp=sharing)
+- [The historical 2019 tables](https://docs.google.com/spreadsheets/d/1s9cs7yTAHibGVSuVyzM0xjJRaYs3-RtTjm1MlKPQG1U/edit?usp=sharing) and [documented cell errors](docs/DETAILS.md#known-errors-in-the-sheet)
 - [arXiv:2001.07325](https://arxiv.org/abs/2001.07325), the paper from the project
